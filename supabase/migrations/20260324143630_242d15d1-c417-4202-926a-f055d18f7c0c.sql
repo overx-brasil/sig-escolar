@@ -1,0 +1,3 @@
+ALTER TABLE public.students ADD COLUMN IF NOT EXISTS has_aee BOOLEAN DEFAULT false;
+ALTER TABLE public.students ADD COLUMN IF NOT EXISTS is_indigenous BOOLEAN DEFAULT false;
+ALTER TABLE public.students ADD COLUMN IF NOT EXISTS is_quilombola BOOLEAN DEFAULT false;

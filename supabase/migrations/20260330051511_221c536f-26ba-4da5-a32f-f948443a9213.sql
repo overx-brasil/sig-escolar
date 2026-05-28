@@ -1,0 +1,1 @@
+ALTER TABLE public.gov_api_config DROP COLUMN IF EXISTS client_secret;

@@ -1,0 +1,6 @@
+﻿
+> vite_react_shadcn_ts@0.0.0 typecheck
+> tsc --noEmit -p tsconfig.app.json
+
+src/components/comunicados/CommunicationAnalyticsTab.tsx(5,55): error TS1005: ',' expected.
+src/pages/ESGPage.tsx(24,43): error TS1005: ',' expected.

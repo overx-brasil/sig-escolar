@@ -1,0 +1,174 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222 47% 11%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+
+    --primary: 247 72% 63%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 247 97% 96%;
+    --secondary-foreground: 247 72% 63%;
+
+    --muted: 247 20% 95%;
+    --muted-foreground: 222 20% 30%;
+
+    --accent: 326 89% 74%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 4 74% 57%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 145 63% 42%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 35 90% 52%;
+    --warning-foreground: 0 0% 100%;
+
+    --border: 247 20% 93%;
+    --input: 247 20% 93%;
+    --ring: 247 72% 63%;
+
+    --radius: 1rem;
+
+    --sidebar-background: 249 100% 98%;
+    --sidebar-foreground: 222 20% 25%;
+    --sidebar-primary: 247 72% 63%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 247 72% 96%;
+    --sidebar-accent-foreground: 247 72% 63%;
+    --sidebar-border: 247 20% 92%;
+    --sidebar-ring: 247 72% 63%;
+  }
+
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'DM Sans', 'Inter', system-ui, -apple-system, sans-serif;
+    font-size: 16px;
+    letter-spacing: -0.01em;
+  }
+
+  h1, h2, h3 {
+    @apply font-bold text-foreground;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+
+  label {
+    font-size: 14px;
+  }
+}
+
+@layer utilities {
+  /* Card hover effect */
+  .card-hover {
+    @apply transition-all duration-200 hover:shadow-md hover:-translate-y-0.5;
+  }
+
+  /* Badge pulse for alerts */
+  .badge-pulse {
+    @apply animate-pulse-subtle;
+  }
+
+  /* Stagger children animation */
+  .stagger-children > * {
+    @apply animate-in fade-in-0 duration-300;
+  }
+  .stagger-children > *:nth-child(1) { animation-delay: 0ms; }
+  .stagger-children > *:nth-child(2) { animation-delay: 50ms; }
+  .stagger-children > *:nth-child(3) { animation-delay: 100ms; }
+  .stagger-children > *:nth-child(4) { animation-delay: 150ms; }
+  .stagger-children > *:nth-child(5) { animation-delay: 200ms; }
+  .stagger-children > *:nth-child(6) { animation-delay: 250ms; }
+
+  /* Lúcid Art Glassmorphism */
+  .glass-light {
+    @apply bg-white/70 backdrop-blur-xl border border-white/40 shadow-soft;
+  }
+
+  .glass-vibrant {
+    @apply bg-white/60 backdrop-blur-2xl border border-primary/10 shadow-premium;
+  }
+
+  .glass-card {
+    @apply bg-white/40 backdrop-blur-lg border border-white/20 shadow-premium hover:shadow-xl transition-all duration-300;
+  }
+}
+
+/* Accessibility classes */
+body.high-contrast {
+  filter: contrast(1.4);
+}
+
+body.dark-mode-acc {
+  filter: invert(1) hue-rotate(180deg);
+}
+
+body.dark-mode-acc img,
+body.dark-mode-acc video,
+body.dark-mode-acc svg {
+  filter: invert(1) hue-rotate(180deg);
+}
+
+body.daltonism-mode {
+  filter: saturate(0.5) contrast(1.2);
+}
+
+body.wide-spacing {
+  line-height: 2;
+  letter-spacing: 0.05em;
+  word-spacing: 0.1em;
+}
+
+body.big-cursor,
+body.big-cursor * {
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cpath d='M4 4l18 8-8 3-3 8z' fill='black' stroke='white' stroke-width='1'/%3E%3C/svg%3E") 4 4, auto !important;
+}
+
+body.reading-mode [data-sidebar],
+body.reading-mode .sidebar-trigger {
+  display: none !important;
+}
+
+body.reading-mode main {
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Hide scrollbar for carousels */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Organize VLibras floating widget to avoid colliding with React help buttons */
+[vw] {
+  bottom: 160px !important;
+  right: 28px !important;
+}

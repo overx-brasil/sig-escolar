@@ -1,0 +1,9 @@
+{
+  "userIgnoreFilters": [
+    "node_modules/",
+    "dist/",
+    "public/",
+    "coverage/",
+    ".git/"
+  ]
+}

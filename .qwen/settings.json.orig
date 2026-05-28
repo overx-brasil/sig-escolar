@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(npm run *)",
+      "Bash(dir *)",
+      "Bash(npx *)",
+      "Bash(findstr *)",
+      "Bash(npm test)",
+      "Bash(del *)",
+      "Bash(rmdir *)",
+      "Bash(rd *)",
+      "Bash(taskkill *)",
+      "Bash(timeout *)",
+      "Bash(start *)",
+      "Bash(tasklist *)",
+      "Bash(npm install *)",
+      "Bash(build.bat)",
+      "Bash(select-object *)",
+      "Bash(node *)",
+      "Bash(mkdir *)",
+      "Bash(python *)",
+      "Bash(powershell *)",
+      "Bash(pip install *)",
+      "Bash(xcopy *)"
+    ]
+  },
+  "$version": 3
+}

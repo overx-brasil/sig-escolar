@@ -1,0 +1,225 @@
+{
+  "main": {
+    "id": "3b112f2ff54f1d07",
+    "type": "split",
+    "children": [
+      {
+        "id": "578998c12cd4a853",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2d5fa3d5b150ad2f",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Visualização em gráfico"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "f0ad79663585a424",
+    "type": "split",
+    "children": [
+      {
+        "id": "7343c39df846563a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4e3eeb7049b65037",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": true
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de arquivos"
+            }
+          },
+          {
+            "id": "000986ba69bc8ecf",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "apis",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Procurar"
+            }
+          },
+          {
+            "id": "baf9c4b3958aeb1e",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "5072521ad013f166",
+    "type": "split",
+    "children": [
+      {
+        "id": "9677fdd4f7872668",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1acdacc13e4292d2",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Links inversos"
+            }
+          },
+          {
+            "id": "d0eb96ad70f0cb59",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Links de saída"
+            }
+          },
+          {
+            "id": "48a781f95480e006",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "9a0625c9f0b52197",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas as propriedades"
+            }
+          },
+          {
+            "id": "f0dd86bb0223efde",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Sumário"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir a troca rápida": false,
+      "graph:Abrir visualização em gráfico": false,
+      "canvas:Criar novo canvas": false,
+      "daily-notes:Abrir a nota de hoje": false,
+      "templates:Inserir modelo": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Criar nova base": false,
+      "workspaces:Gerenciar leiautes da área de trabalho": false,
+      "zk-prefixer:Criar nova nota única": false
+    }
+  },
+  "active": "2d5fa3d5b150ad2f",
+  "lastOpenFiles": [
+    "supabase/migrations/20260512_security_hardening.sql",
+    "dist/assets/VistoriasPage-CMP1-Zc9.js",
+    "dist/assets/validators-wn-OVt-l.js",
+    "dist/assets/ValidarSeloPage-BW4-aSaz.js",
+    "dist/assets/ValidarDocumentoPage-pPVXxu9u.js",
+    "dist/assets/useTransportMutations-B6SczFJu.js",
+    "dist/assets/useSignedPhotoUrl-COcwtTVh.js",
+    "dist/assets/useSchoolSelector-CmiIhMxE.js",
+    "dist/assets/UserManagementPage-4-R88slO.js",
+    "dist/assets/useQuipData-yg5DWhpc.js",
+    "dist/assets/usePermissions-CDPdkA3k.js",
+    "OBSIDIAN_NOTES/ARCHIVE/RELATORIO_FINAL_SESSAO_EAP.md",
+    "TECH_DEBT.md",
+    "node-portable/node-v22.13.1-win-x64/node_modules/npm/docs/content/commands/npm-search.md",
+    "OBSIDIAN_NOTES/000_HOME_SIGESCOLAR.md",
+    "node_modules/@types/canvas-confetti/README.md",
+    "node_modules/canvas-confetti/README.md",
+    "node_modules/react-confetti/README.md",
+    "node_modules/tween-functions/HISTORY.md",
+    "node_modules/tween-functions/README.md",
+    "OBSIDIAN_NOTES/LEI_10_API_FORGE.md",
+    "OBSIDIAN_NOTES/FUNC_08_PME_PNE_Metas.md",
+    "OBSIDIAN_NOTES/FUNC_01_Cardapio_WhatsApp.md",
+    "OBSIDIAN_NOTES/001_ROADMAP_9_FUNCOES.md",
+    "node_modules/@gilbarbara/types/node_modules/type-fest/readme.md",
+    "RELATORIO_FORENSE_PERFORMANCE.md",
+    "RELATORIO_AVALIACAO_DOCENTE_SECRETARIO.md",
+    "AS_11_LEIS_INVIOLAVEIS.md",
+    "RELATORIO_HUMANIZACAO_V2.md",
+    "Sem título 1.md",
+    "Sem título.md",
+    "implementation_plan.md",
+    "node_modules/json5/README.md",
+    "node_modules/@humanwhocodes/module-importer/README.md",
+    "node-portable/node-v22.13.1-win-x64/node_modules/npm/docs/content/commands/npm-whoami.md",
+    "node-portable/node-v22.13.1-win-x64/node_modules/npm/node_modules/socks/docs/examples/javascript/bindExample.md",
+    "dist/pwa-icon-192.png",
+    "dist/placeholder.svg",
+    "Sem título 1.canvas",
+    "Sem título 2.canvas"
+  ]
+}
